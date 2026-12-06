@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms colibri_nano_wallet_reentrancy_blocked
+#print axioms colibri_nano_wallet_underpaid_rejected
+#print axioms colibri_nano_wallet_zero_owner_rejected
+#print axioms colibri_nano_wallet_mint_preserves_cap
+#print axioms colibri_nano_wallet_mint_conserves_supply_diff
+end LeanVerify
